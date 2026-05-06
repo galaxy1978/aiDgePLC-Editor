@@ -1,0 +1,19 @@
+{
+  "name": "aiDgePLC-editor",
+  "version": "4.1.1",
+  "description": "aiDgePLC Editor - IDE capable of creating programs for the aiDgeController Runtime",
+  "license": "MIT",
+  "author": {
+    "name": "aiDgePLC Editor"
+  },
+  "main": "./dist/main/main.js",
+  "scripts": {
+    "rebuild": "node -r ts-node/register ../../scripts/electron-rebuild.js",
+    "postinstall": "npm run rebuild && npm run link-modules",
+    "link-modules": "node -r ts-node/register ../../scripts/link-modules.ts"
+  },
+  "dependencies": {
+    "serialport": "^12.0.0",
+    "socket.io-client": "^4.8.1"
+  }
+}
