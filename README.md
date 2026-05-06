@@ -1,12 +1,5 @@
 # aiDgePLC Editor
 
-![GitHub stars](https://img.shields.io/github/stars/Autonomy-Logic/openplc-editor?color=fa6470)
-![GitHub issues](https://img.shields.io/github/issues/Autonomy-Logic/openplc-editor?color=d8b22d)
-
-<p align="center">
-<img alt="draft-cover" src="assets/images/github-background.png">
-</p>
-
 ## 简介
 
 **aiDgePLC Editor** 是基于 [OpenPLC Editor](https://github.com/Autonomy-Logic/openplc-editor) 开发的下一代PLC编程IDE。它继承了OpenPLC Editor的所有核心功能，并在此基础上进行了扩展和优化，为工业自动化领域提供了更强大的开发工具。
