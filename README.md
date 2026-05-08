@@ -1,4 +1,3 @@
-```markdown
 # aiDgePLC Editor
 
 In industrial IoT and edge computing scenarios, gateway devices often need to undertake certain local logic control tasks. The traditional approach is that the gateway handles data acquisition and forwarding, while a PLC takes care of logic control — each performs its own role but they are decoupled: data exchange requires additional communication configuration, variable mapping relies on manual alignment, and troubleshooting becomes difficult when issues arise.
