@@ -4,7 +4,7 @@ In industrial IoT and edge computing scenarios, gateway devices often need to un
 
 **aiDgePLC Editor** was developed precisely to solve this problem. It is a PLC programming environment built as a derivative of **OpenPLC Editor** (version 4.1.1), with a single core goal: make data exchange between PLC programs and the aiDgeController gateway seamless.
 
-Project link: [[https://gitee.com/galaxy_0/ai-dge-plceditor](https://github.com/galaxy1978/aiDgePLC-Editor.git)]
+Project link: [https://github.com/galaxy1978/aiDgePLC-Editor.git](https://github.com/galaxy1978/aiDgePLC-Editor.git)]
 
 ## 1. What It Is and What It Is Not
 
